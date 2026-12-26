@@ -5,7 +5,7 @@ app = Flask('')
 
 @app.route('/')
 def main():
-    return "Developer https://albinpraveen.ml"
+    return "Developer https://albinpraveen.com"
 
 def run():
     app.run(host="0.0.0.0", port=8080)
